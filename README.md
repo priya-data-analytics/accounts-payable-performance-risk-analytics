@@ -177,3 +177,36 @@ This project demonstrates the ability to translate business requirements into an
 ## About the Author
 
 An Accounts Payable and Procure-to-Pay professional with 8 years of domain experience, transitioning into Data Analytics by combining business process expertise with analytical and visualization skills.
+
+
+---
+
+## Dashboard Preview
+
+### KPI Overview
+![KPI Overview](Screenshots/01_Dashboard_KPI_Overview.png)
+
+### Invoice Status and Aging Analysis
+![Invoice Status and Aging](Screenshots/02_Invoice_Status_and_Aging.png)
+
+### Vendor Risk Analysis
+![Vendor Risk Analysis](Screenshots/03_Vendor_Risk_Analysis.png)
+
+### Exception and Pareto Analysis
+![Exception Analysis](Screenshots/04_Exception_and_Pareto_Analysis.png)
+
+### Formula and Data Integrity Audit
+![Data Integrity Audit](Screenshots/05_Formula_and_Data_Integrity_Audit.png)
+
+### Full Interactive Dashboard
+![Full Dashboard](Screenshots/06_Full_Dashboard.png)
+
+### Interactive Slicer Demonstration
+![Slicer Demo](Screenshots/07_Interactive_Slicer_Demo.png)
+
+### Executive Summary
+![Executive Summary](Screenshots/08_Executive_Summary.png)
+
+### Management Recommendations
+![Management Recommendations](Screenshots/09_Management_Recommendations.png)
+
